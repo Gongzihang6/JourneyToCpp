@@ -75,6 +75,11 @@ nav:
     - 首页: index.md
     - 基础语法知识:
         - Lambda表达式: 基础语法知识/Lambda表达式.md
+        - 大杂烩: 基础语法知识/大杂烩.md
+    - STL:
+        - C++标准库数据结构: STL/C++标准库数据结构.md
+        - 前缀和: STL/前缀和.md
+        - 知识点: STL/知识点.md
 
 
 # 右上角展示GitHub仓库
